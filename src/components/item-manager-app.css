@@ -1,0 +1,50 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 20px; /* Header alignment */
+}
+
+/* Table basic style */
+.item-table {
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.item-table th,
+.item-table td {
+  border-bottom: 1px solid black;
+}
+
+/* Header */
+#h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.item-table input,
+.item-table select,
+.item-table button {
+  padding: 4px;
+  margin: 2px;
+  border: 1px solid black;
+  font-size: 0.9rem;
+}
+
+.item-table button {
+  cursor: pointer;
+}
+.item-table td {
+  border: 1px solid red;
+}
+
+/* FORCE TABLE ROWS TO SHOW */
+.item-table tbody tr {
+  display: table-row !important;
+  height: auto !important;
+}
+
+.item-table td {
+  padding: 6px !important;
+}
+
+
+
